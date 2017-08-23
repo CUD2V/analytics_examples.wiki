@@ -9,28 +9,51 @@ Here are the high level Python packages used:
 * psycopg2
 * pandas.io.sql
 * bokeh
+* pandas-gbq
+* google_auth_oauthlib
+* google-auth-httplib2
 
-The example code is provided as a Jupyter notebook. Some versions of Jupypter encounter a problem when trying to load too much data into memory. Here's how to resolve the issue:
+
+### Notes on installing required libraries
+
+You can install pandas-gbq via pip or conda:
+
+`pip install pandas-gbq`
+
+or
+
+`conda install pandas-gbq -c conda-forge`
+
+Some required dependencies for pandas-gbq are only available via pip:
+
+```
+pip install --upgrade google_auth_oauthlib
+pip install --upgrade google-auth-httplib2
+```
 
 ### How to fix "IOPub data rate exceeded" error
+The example code is provided as a Jupyter notebook. Some versions of Jupypter encounter a problem when trying to load too much data into memory. Here's how to resolve the issue:
 
 #### If you get this error:
 
-> The notebook server will temporarily stop sending output
-> to the client in order to avoid crashing it.
-> To change this limit, set the config variable
-> `--NotebookApp.iopub_data_rate_limit`.
+```
+The notebook server will temporarily stop sending output
+to the client in order to avoid crashing it.
+To change this limit, set the config variable
+`--NotebookApp.iopub_data_rate_limit`.
+```
 
-Default value is 1000000
+The default value for iopub_data_rate_limit (at least in the version of Jupyter I'm running) is 1000000.
 
 #### Solution
 
-To fix it, do the following from a command line window:
+```
+jupyter notebook --generate-config
+Writing default config to: /Users/seth/.jupyter/jupyter_notebook_config.py
+```
 
+Add this line to the generated configuration file (or the configuration file you already have):
 
-`jupyter notebook --generate-config`
-`Writing default config to: /Users/seth/.jupyter/jupyter_notebook_config.py`
-
-Add this line:
-
-`c.NotebookApp.iopub_data_rate_limit = 10000000`
+```
+c.NotebookApp.iopub_data_rate_limit = 10000000
+```
