@@ -3,13 +3,13 @@ This example uses Python, downloaded from [https://www.continuum.io/downloads](h
 Here are the high level Python packages used:
 
 * Anaconda Default Packages:
- * pandas
- * IPython
- * psycopg2
- * pandas.io.sql
- * bokeh
+  * pandas
+  * IPython
+  * psycopg2
+  * pandas.io.sql
+  * bokeh
 * Additional packages installed via conda or pip
- * pandas-gbq
+  * pandas-gbq
 
 
 ### Notes on installing required libraries
