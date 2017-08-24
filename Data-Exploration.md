@@ -17,6 +17,7 @@ Saved output to csv file. csvkit is an excellent toolkit for dealing with csv fi
 
 csvlook table_row_count.csv
 
+```
 |------------------------------+-------------|
 |  omop synpuf table name      |  row count  |
 |------------------------------+-------------|
@@ -60,6 +61,7 @@ csvlook table_row_count.csv
 |  visit_occurrence_count      | 5,579,542   |
 |  vocabulary_count            | 42          |
 |------------------------------+-------------|
+```
 
 Example of csvstat on provider
 ```
@@ -137,7 +139,7 @@ limit 100;
 
 ## Measurements, Procedures
 
-```
+```sql
 select min(measurement_date), max(measurement_date) from synpuf5.measurement
 limit 100;
 
