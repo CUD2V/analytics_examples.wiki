@@ -23,13 +23,22 @@ As an FYI, due to the size of the full SynPUF data set, the steps and data provi
 ### Google BigQuery
 
 #### Hosted version
-The data for this sample project is already hosted on a public Google BigQuery project. To access it...
+The data for this sample project is already hosted on a Google BigQuery project that has been publicly shared. To access it, go to https://bigquery.cloud.google.com/dataset/synpuf-omop-project:synpuf_omop If you don't already have a Google account, you will be required to create one. It may also prompt you to create a project or other Google Cloud items, but that is not necessary.
 
 #### Load your own BigQuery
 AVRO files (data + metadata) are available to be loaded directly into BigQuery.
 
 Currently files are available at http://10.57.102.123
 
+You can load avro files via the (BigQuery)[https://bigquery.cloud.google.com/] webUI, or via command line. Here's a few examples of how to load avro files via command line:
+
+```
+bq load --source_format=AVRO synpuf_omop.vocabulary gs://sop_bucket/synpuf_avro/vocabulary.avro
+
+bq load --source_format=AVRO synpuf_omop.concept_ancestor gs://sop_bucket/synpuf_avro/concept_ancestor_*.avro
+```
+
+For full list and additional details, see [[Miscellaneous Notes|Miscellaneous-Notes]]
 
 ### Build your own PostgreSQL database
 Follow instructions here: https://github.com/OHDSI/ETL-CMS/blob/master/python_etl/README.md

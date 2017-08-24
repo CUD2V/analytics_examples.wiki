@@ -119,3 +119,7 @@ Docker command to create new instance of Nginx
 ```shell
 docker run --name nginx_server -d -v /c/Users/russeset/Documents/docker/nginx/log:/var/log/nginx -v /c/Users/russeset/Documents/docker/nginx/html:/usr/share/nginx/html:ro -v /c/Users/russeset/Documents/docker/nginx/conf:/etc/nginx:ro -p 8080:80 -i nginx
 ```
+
+## Overview of sharing data in BigQuery
+
+http://blog.sunshineonacloudy.net/2015/03/howtopubliclyshareagooglebigquerydataset.html
