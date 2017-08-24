@@ -1,4 +1,4 @@
-This example uses Python, downloaded from [https://www.continuum.io/downloads](https://www.continuum.io/downloads). The Anaconda distribution is a data science oriented collection of software and software development tools that runs on Windows, macOS, and Linux.
+This example uses Python 3 (but from my testing actually works as is with Python 2), downloaded from [https://www.continuum.io/downloads](https://www.continuum.io/downloads). The Anaconda distribution is a data science oriented collection of software and software development tools that runs on Windows, macOS, and Linux.
 
 Here are the high level Python packages used:
 
