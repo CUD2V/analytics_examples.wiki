@@ -5,16 +5,23 @@ Here are the high level Python packages used:
 * Anaconda Default Packages:
  * pandas
  * IPython
- * psycopg2
  * pandas.io.sql
- * bokeh
+ * bokeh (due to recent changes, this example works best with 0.12.6 or previous, also I recommend reading 0.12.5 documentation)
 * Additional packages installed via conda or pip
+ * psycopg2
  * pandas-gbq
 
 
 ### Notes on installing required libraries
 
-You can install pandas-gbq via conda forge or pip:
+Using conda, load required libraries into a new environment:
+
+```
+conda create --name <envname> --file requirements.txt
+source activate <envname>
+```
+
+Then install pandas-gbq via conda forge or pip:
 
 `conda install pandas-gbq -c conda-forge`
 
