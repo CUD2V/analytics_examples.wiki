@@ -28,7 +28,7 @@ The data for this sample project is already hosted on a Google BigQuery project 
 #### Load your own BigQuery
 AVRO files (data + metadata) are available to be loaded directly into BigQuery.
 
-Currently files are available at http://10.57.102.123
+Currently files are available at http://10.57.102.123 (contact this repo's owner for access)
 
 You can load avro files via the (BigQuery)[https://bigquery.cloud.google.com/] webUI, or via command line. Here's a few examples of how to load avro files via command line:
 
@@ -61,4 +61,4 @@ Also, make sure to check md5s as these are large downloads that may take many ho
 I recommend increasing max_wal_size (4GB) and shared_buffer (depends on RAM - 512MB - 8GB) to improve performance.
 
 ### Import files into other DB type
-SynPUF data is available in JSON and CSV formats at http://10.57.102.123
+SynPUF data is available in JSON and CSV formats at http://10.57.102.123 (contact this repo's owner for access)
