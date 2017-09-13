@@ -7,5 +7,5 @@ Setup:
 * [[Data setup|Data-setup]]
 
 Source Code:
-* [[Jupyter Notebook|https://github.com/CUD2V/analytics_example/blob/master/synpuf_exploration.ipynb]] (Python)
+* [[Jupyter Notebook|https://github.com/CUD2V/analytics_examples/blob/master/synpuf_exploration.ipynb]] (Python)
 * [[Data Exploration|Data-Exploration]]
